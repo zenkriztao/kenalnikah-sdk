@@ -1,0 +1,11 @@
+node_modules/
+*.tgz
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Never commit registry signing keys or mcp-publisher tokens
+*.pem
+*.hex
+mcp-key.*
+.mcpregistry_*

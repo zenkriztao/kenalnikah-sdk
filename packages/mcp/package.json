@@ -1,0 +1,46 @@
+{
+  "name": "kenalnikah-mcp",
+  "version": "0.1.0",
+  "description": "Stdio MCP server for Kenal Nikah: lets AI agents read public tracks, pricing, guides, FAQ and create readiness plans.",
+  "mcpName": "id.kenalnikah/kenalnikah",
+  "type": "module",
+  "bin": {
+    "kenalnikah-mcp": "bin/kenalnikah-mcp.js"
+  },
+  "exports": {
+    ".": "./src/proxy.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kenalnikah",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "agent",
+    "ai-agent",
+    "taaruf",
+    "matchmaking",
+    "indonesia"
+  ],
+  "author": "Kenal Nikah",
+  "license": "MIT",
+  "homepage": "https://kenalnikah.id/developers/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenkriztao/kenalnikah-sdk.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/zenkriztao/kenalnikah-sdk/issues"
+  }
+}

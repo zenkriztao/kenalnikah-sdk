@@ -1,0 +1,44 @@
+{
+  "name": "kenalnikah-cli",
+  "version": "0.1.0",
+  "description": "Command line client for the public Kenal Nikah API: tracks, memberships, guides, FAQ, search and readiness plans.",
+  "type": "module",
+  "bin": {
+    "kenalnikah": "bin/kenalnikah.js"
+  },
+  "exports": {
+    ".": "./src/cli.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kenalnikah",
+    "mcp",
+    "agent",
+    "ai-agent",
+    "taaruf",
+    "matchmaking",
+    "indonesia",
+    "cli"
+  ],
+  "author": "Kenal Nikah",
+  "license": "MIT",
+  "homepage": "https://kenalnikah.id/developers/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenkriztao/kenalnikah-sdk.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/zenkriztao/kenalnikah-sdk/issues"
+  }
+}

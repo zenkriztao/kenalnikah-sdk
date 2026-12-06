@@ -1,0 +1,48 @@
+{
+  "name": "kenalnikah-sdk",
+  "version": "0.1.0",
+  "description": "JavaScript client for the public Kenal Nikah API: tracks, memberships, guides, FAQ, search and readiness plans.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kenalnikah",
+    "mcp",
+    "agent",
+    "ai-agent",
+    "taaruf",
+    "matchmaking",
+    "indonesia",
+    "sdk",
+    "api-client"
+  ],
+  "author": "Kenal Nikah",
+  "license": "MIT",
+  "homepage": "https://kenalnikah.id/developers/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenkriztao/kenalnikah-sdk.git",
+    "directory": "packages/sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/zenkriztao/kenalnikah-sdk/issues"
+  }
+}

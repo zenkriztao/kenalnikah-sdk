@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "id.kenalnikah/kenalnikah",
+  "title": "Kenal Nikah",
+  "description": "Indonesian marriage matchmaking: public tracks, pricing, guides, FAQ and readiness plans.",
+  "version": "0.1.0",
+  "websiteUrl": "https://kenalnikah.id/developers/mcp",
+  "repository": {
+    "url": "https://github.com/zenkriztao/kenalnikah-sdk",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kenalnikah.id/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "kenalnikah-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
